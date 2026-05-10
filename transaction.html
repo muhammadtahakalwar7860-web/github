@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+  body{
+justify-content: center;
+        margin: 10px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+.heading{
+font-size: 30px;
+margin: 0;
+color: chocolate;
+}
+.parent{
+border: 4px solid red;
+font-size: 50px;
+margin: 10px;
+}
+.box{
+background-color: blueviolet;
+color: chartreuse;
+transition-duration: 2s;
+transition-timing-function: ease-in;
+transition:height;
+transition:background color;
+}
+.box:hover{
+    height: 300px;
+width: 400px;
+background-color: brown;
+color: cornflowerblue;
+}
+</style>
+</head>
+<body>
+        <div class="heading"> 
+<h1>I am heading one</h1>
+<h2>I am heading two in htl</h2>
+<h2>I am heading 2 again</h2>
+    </div>
+    <div class="parent">
+<div class="box">ABC</div>
+<div class="box">XYZ</div>
+<div class="box">EFG</div>
+    </div>
+</body>
+</html>
